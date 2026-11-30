@@ -9,7 +9,7 @@ import { SampleFunctionDefinition } from "./functions/sample_function.ts";
 export default Manifest({
   name: "deno-function-template",
   description: "A template for building standalone functions in Slack",
-  icon: "assets/default_new_app_icon.png",
+  icon: "assets/icon.png",
   functions: [SampleFunctionDefinition],
   outgoingDomains: [],
   botScopes: [
